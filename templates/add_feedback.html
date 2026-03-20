@@ -4,10 +4,13 @@
 
 <h1>Add Feedback</h1>
 
-<form method="POST" action="{{ url_for('add_feedback') }}">
+<form method="POST" action="{{ url_for('submit_feedback') }}">
     
     <label>Name:</label><br>
     <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
 
     <label>Message:</label><br>
     <textarea name="message" rows="5" required></textarea><br><br>
